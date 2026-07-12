@@ -1,0 +1,5 @@
+[autorun]
+open=Special\Win95\Autorun.exe
+icon=Special\Win95\Autorun.exe
+shell\ReadMe\command=notepad \Infinity\Castle\ReadMe.txt
+shell\ReadMe=Release &Notes

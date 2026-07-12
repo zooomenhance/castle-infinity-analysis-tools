@@ -1,0 +1,35 @@
+CLBG
+
+EXTERN _message, _arguments
+ADDRESS masterAddr
+ADDRESS bigBrain = ADDRESS{ 'SECT', 'COBJ', 'BIGB' }
+ADDRESS bigBrainBrn
+
+INTEGER score, points
+INTEGER inited = 0
+
+
+BEGIN
+
+IF inited == 0 THEN
+	bigBrainBrn = RemapAddress( bigBrain, 0 )
+	inited = 1
+ENDIF
+
+// Need to get use Jay's message here to get the real master
+// This is a free instance we need to send address and score to the distributed big brain
+IF _message == 'add0' THEN
+	score = GetActorData( 1 )
+	masterAddr = GetMsgAddress( var _arguments )
+	SendMsg( bigBrainBrn, 'add0', masterAddr.RsrcMgr, masterAddr.Type, masterAddr.ID, score ) 
+
+// This is a free instance we need to delete address and score from the distributed big brain
+ELSEIF _message == 'del0' THEN
+	masterAddr = GetMsgAddress( var _arguments )
+	SendMsg( bigBrainBrn, 'del0', masterAddr.RsrcMgr, masterAddr.Type, masterAddr.ID, score )
+
+ELSEIF _message == 'Guid' THEN
+	SendMsg( bigBrainBrn, 'Guid', BYTE points )
+ENDIF
+
+END

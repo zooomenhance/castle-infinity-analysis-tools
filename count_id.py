@@ -1,0 +1,18 @@
+import struct
+
+def count_id(mmf_path, target_id):
+    with open(mmf_path, "rb") as f:
+        count = struct.unpack("<I", f.read(4))[0]
+        found = []
+        for i in range(count):
+            entry_data = f.read(12)
+            offset, size, fid = struct.unpack("<III", entry_data)
+            if fid == target_id:
+                found.append({"index": i, "offset": offset, "size": size})
+    return found
+
+if __name__ == "__main__":
+    res = count_id(r"C:\c8\beta\Art\art.mmf", 616)
+    print(f"Found {len(res)} entries with ID 616.")
+    for r in res[:10]:
+        print(f"  Index {r['index']}, Offset {r['offset']:08X}, Size {r['size']}")

@@ -1,0 +1,10 @@
+*.mmf
+C8 Dump/
+extracted_tiles_s2/
+castle-infinity-cd/
+Sector_02_v4.html
+infinity.html
+wading_pools_map.html
+*.bmp
+__pycache__/
+*.pyc

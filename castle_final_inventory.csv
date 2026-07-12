@@ -1,0 +1,72 @@
+Sector Number,Sector Name,SCHTICK Parts,Items,Exits To (Sector Numbers)
+1,Your Room,,,"21, 26, 31, 35, 37, 40, 41, 49"
+2,Wading Pools,Torso: SUBMARINE,,"0, 1, 9, 41"
+3,Control Room 1,,,"0, 1, 41"
+4,Water Whirled,,,"1, 6, 41"
+5,Seaquest 1,,,"2, 4, 7, 41"
+6,Danger Dive 1,,,"2, 10, 41"
+7,Si! Cucumber,,,"1, 8, 41"
+8,Treasure Chest,"Legs: SPLOOPY, Legs: STONEHENGE",,"1, 10, 41"
+9,Faucet Hall,,,"0, 1, 2, 15, 41"
+10,Monster Board,,,"1, 11, 41"
+11,Water Gun One,Torso: BAG,,"1, 2, 37, 41"
+12,Abyss 1,,,"1, 9, 13, 41"
+13,Abyss 2,,,"1, 9, 14, 41"
+14,Abyss 3,,,"1, 9, 41, 44"
+15,DownDownDown,Torso: CRAB,,"1, 41, 45"
+16,Portrait Gallery,Legs: JET,,"1, 41, 45, 82"
+17,Super Duper Seaquest 1,,,"0, 9, 41"
+18,Super Duper Seaquest 2,,,"0, 9, 41"
+19,Super Duper Seaquest 3,,,"9, 41, 44"
+20,Water Gun Two,Legs: HANDSHAKE,,"1, 2, 41"
+21,The Big Pit,"Head: SKILLET, Legs: NEWSNOWMAN",,"1, 24, 41, 70"
+22,Brainsucker Alley One,"Legs: CRUTCH, Torso: GOOEY, Torso: LIGHTBULB",,"1, 26, 41, 46, 71"
+23,Cheesy Chamber,"Head: HOTAIR, Torso: SHADE",,"1, 36, 41"
+24,Double Secret Cheesy Chamber,"Torso: GUITAR, Torso: HEART",,"1, 36, 41"
+25,Hrozz's Hroost,,,"21, 48, 50"
+26,Chaos Corridor,,,"0, 1, 22, 41"
+27,Hazard Hall,Head: TOILET,,"0, 1, 21, 29, 41, 61"
+28,Hall of Noses,"Torso: HEROINE, Torso: SATURN",,"0, 1, 23, 41"
+29,Rungus Room,"Head: SAWBOY, Legs: PLUMBER, Torso: CYMBALS",,"1, 21, 34, 41, 59"
+30,Deadend,Head: ROBOT,,"1, 41, 48"
+31,Don't Go In Here,Torso: AIRPLANE,,"1, 34, 41"
+32,Scram Knot 21,Head: FLATDOG,,"1, 30, 33, 41"
+33,Scram Knot 27a,"Head: BAT, Torso: HERO",,"1, 36, 41"
+34,Scram Center,,,"1, 32, 41"
+35,Art-U-See 'Em,,,"37, 38, 39, 41"
+36,Club Infinity,,,"37, 41"
+37,Central Fountain,,,"2, 26, 35, 40, 41"
+38,Doctor Foster's Lab,,,"37, 58"
+39,Poet's Loko,,,58
+40,Hall of Science,,,"37, 41"
+41,Beyond the Beyond 1,,,"35, 42"
+42,Beyond the Beyond 2,,,"35, 36"
+43,Control Room Two,,,"0, 1, 12, 41"
+44,God of the Sea,"Head: BUCKET, Head: WENCES",,"0, 1, 41, 45"
+45,Le Grande Tracque,,,"0, 1, 16, 20, 41, 80"
+46,Brainsucker Alley Two,"Legs: STORM, Torso: NEWSNOWMAN",,"1, 27, 41"
+47,Hall of Peril,,,"0, 41, 48"
+48,Bridge of Death,,,"0, 1, 41"
+49,Trace's Training Track,,,1
+50,Hall of Victory,Torso: ROLLO,,"36, 45"
+51,Sam'n Gail,,,1
+52,Hrozz's Landing,Torso: BARBER,,36
+53,Cloverleaf,Head: NEWSNOWMAN,,21
+54,Control Room 3,Head: FLATDAD,,"0, 44"
+56,Oceana,,,"38, 44"
+57,Rodney's Obstacle Course,"Head: WEDGE, Legs: UNICYCLE",,"21, 36"
+58,Trace's Training Sectors,,,"37, 39, 83"
+59,Brainsucker Alley Part 4,"Torso: HANDS, Torso: HEROINE",,62
+61,Cake,"Head: BALLOON, Head: FLATBOY, Head: HAMMER, Head: PIE, Head: WEDGE, Torso: PUNCHING",,41
+62,Mayhem Manor,,,"0, 80"
+66,Vertigo,Head: UMBRELLA,,"0, 21"
+67,Trio Tyranny,Head: EYEBALL,,38
+68,Cheezowie,Torso: MIRROR,,38
+70,Whole of Illusions,Legs: BUZZSAW,,"21, 38"
+71,Seismic Center,Head: GUMBALL,,62
+77,Theme,,,78
+78,StellaCenter,,,1
+80,Corridor of Pain,,,81
+81,Sands of Time,Legs: BOWLING,,"8, 45"
+82,World 1-1,,,9
+83,Designer's Den,,,58

@@ -1,0 +1,149 @@
+ASCII	// ASCII tag
+11 	// Version
+0 	// RefNum (type)
+
+	// Next resource
+RSRC 
+'TYPE' 'EFCT' 
+'IDNT' 2 
+'VERS' 11 
+'FLAG' 0 
+'ENDH' 
+
+	// Resource Data
+ASCII	// ASCII tag
+
+	// MsgHandler stuff
+2 	// Handler Type
+!1000000010010! 	// Handler Flags
+0 	// Has Tags (FALSE)
+
+
+	// Affecter Stuff
+4 	// Type
+
+0 	// Has Filter (FALSE)
+	// Boundary
+0 	// Type
+-60 320 640 416 	// Init gross rect
+255 	// GParentID (not used)
+
+	// CEffect stuff
+0 0 	// Accel
+0 0 	// Velocity
+350 48 	// Origin
+
+
+
+
+	// Next resource
+RSRC 
+'TYPE' 'EFCT' 
+'IDNT' 3 
+'VERS' 11 
+'FLAG' 0 
+'ENDH' 
+
+	// Resource Data
+ASCII	// ASCII tag
+
+	// MsgHandler stuff
+2 	// Handler Type
+!1000000010010! 	// Handler Flags
+0 	// Has Tags (FALSE)
+
+
+	// Affecter Stuff
+1 	// Type
+
+0 	// Has Filter (FALSE)
+	// Boundary
+0 	// Type
+-80 -20 660 420 	// Init gross rect
+255 	// GParentID (not used)
+
+	// CEffect stuff
+0 160 	// Accel
+0 0 	// Velocity
+370 220 	// Origin
+
+
+
+
+	// Next resource
+RSRC 
+'TYPE' 'INST' 
+'IDNT' 8 
+'VERS' 11 
+'FLAG' 0 
+'ENDH' 
+
+	// Resource Data
+ASCII	// ASCII tag
+
+1 	// Count
+	// Object
+'PLAY' 'COBJ' 111000 7 0 40 271 40 1 	// objectID  newID  layer  x  y  pri hasMaster
+-1 
+
+
+
+
+	// Next resource
+RSRC 
+'TYPE' 'SECT' 
+'IDNT' 1 
+'VERS' 11 
+'FLAG' 0 
+'ENDH' 
+
+	// Resource Data
+ASCII	// ASCII tag
+
+	// Scene Info
+"Sector64" 
+"shellyb" 
+"2:46PM, 6/26" 
+15 	// FrameRate
+
+
+'PLAY' 'GPAL' 1000 	// Palette
+	// Screen Tracker
+	// Tracker Data
+ABSOLUTE 	// Tracker Mode
+320 240 	// Follower Offset
+2 6 	// Tracker Sensitivity
+5 5 	// Tracker Reaction
+100 100 	// Tracker Max Speed
+320 320 	// Tracker Stretch Limit
+
+	// Layer #0
+-1 
+1 	// Active
+8 	// Movement scale
+0 0 0 0 
+-3 	// Boundaries
+'SECT' 'EFCT' 3 
+'SECT' 'EFCT' 2 
+-3 
+
+-1 
+
+-5 	// End of layers
+'SECT' 'INST' 8 	// Instance List Env
+"" 	// Midi
+"D2" 	// Playset
+73 	// Type
+'GLBL' 'COBJ' 501000 	// Actor object envelope
+	// Entrance information
+'ENTR' 	// Tag
+1 	// Count
+0 320 240 	// layer, pos
+-1 
+
+50 	// Actor Priority
+
+
+
+
+	// Russell loves Lisa    xxx ooo

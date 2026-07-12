@@ -1,0 +1,44 @@
+CLBG
+	INTEGER occupied
+
+	ADDRESS bmp1 = ADDRESS{ 'SECT', 'BMPV', 'BMP1' }
+	ADDRESS bmp2 = ADDRESS{ 'SECT', 'BMPV', 'BMP2' }
+	ADDRESS bmp3 = ADDRESS{ 'SECT', 'BMPV', 'BMP3' }
+	ADDRESS bmp4 = ADDRESS{ 'SECT', 'BMPV', 'BMP4' }
+	ADDRESS bmp5 = ADDRESS{ 'SECT', 'BMPV', 'BMP5' }
+	ADDRESS bmp6 = ADDRESS{ 'SECT', 'BMPV', 'BMP6' }
+	ADDRESS bmp7 = ADDRESS{ 'SECT', 'BMPV', 'BMP7' }
+
+	ADDRESS eff1 = ADDRESS{ 'SECT', 'EFCT', 'EFF1' }
+	ADDRESS eff2 = ADDRESS{ 'SECT', 'EFCT', 'EFF2' }
+
+
+
+BEGIN 
+	IF occupied == 0 THEN
+		SendMsg( bmp1, 'SVIS', 0 )
+		SendMsg( bmp2, 'SVIS', 0 )
+		SendMsg( bmp3, 'SVIS', 0 )
+		SendMsg( bmp4, 'SVIS', 0 )
+		SendMsg( bmp5, 'SVIS', 0 )
+		SendMsg( bmp6, 'SVIS', 0 )
+		SendMsg( bmp7, 'SVIS', 0 )
+
+		SendMsg( eff1, 'SACT', 0 )
+		SendMsg( eff2, 'SACT', 0 )
+
+	ELSE
+		SendMsg( bmp1, 'SVIS', 1 )
+		SendMsg( bmp2, 'SVIS', 1 )
+		SendMsg( bmp3, 'SVIS', 1 )
+		SendMsg( bmp4, 'SVIS', 1 )
+		SendMsg( bmp5, 'SVIS', 1 )
+		SendMsg( bmp6, 'SVIS', 1 )
+		SendMsg( bmp7, 'SVIS', 1 )
+
+		SendMsg( eff1, 'SACT', 1 )
+		SendMsg( eff2, 'SACT', 1 )
+	
+	ENDIF	
+
+END

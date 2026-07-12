@@ -1,0 +1,14 @@
+CLBG
+
+ADDRESS SndMgr = ADDRESS{ 'GLBL', 'SNDM', 1 }
+
+
+BEGIN
+	IF _message == 'GBLC' THEN
+		PRINT "Playing Sound"
+	//	SendMsg( SndMgr, 'PSND', 'BLAT', BYTE 1, BYTE 1, WORD 127, BYTE 0, BYTE 0, WORD 0 )
+		SendMsg( SndMgr, 'PSND', 'EXP2', BYTE 10, BYTE 1, WORD 127, BYTE 0, BYTE 0, WORD 0 )
+		PRINT "Sound Played"
+	ENDIF
+
+END

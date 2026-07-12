@@ -1,0 +1,53 @@
+Sector,Room Name,Part ID,Type ID,Part Definition
+2,Wading Pools,56,1,T56SUBMARINE
+8,Treasure Chest,13,2,L13SPLOOPY
+8,Treasure Chest,28,2,L28STONEHENGE
+11,Water Gun One,51,1,T51BAG
+15,DownDownDown,3,1,T03CRAB
+16,Portrait Gallery,9,2,L09JET
+20,Water Gun Two,51,2,L51HANDSHAKE
+21,The Big Pit,42,2,L42NEWSNOWMAN
+21,The Big Pit,54,0,H54SKILLET
+22,Brainsucker Alley One,10,1,T10LIGHTBULB
+22,Brainsucker Alley One,11,0,H11PERISCOPE
+22,Brainsucker Alley One,22,1,T22GOOEY
+23,Cheesy Chamber,17,0,H17HOTAIR
+23,Cheesy Chamber,23,0,H23FLATGIRL
+24,Double Secret Cheesy Chamber,14,1,T14GUITAR
+24,Double Secret Cheesy Chamber,31,1,T31HEART
+27,Hazard Hall,51,0,H51TOILET
+28,Hall of Noses,21,1,T21HEROINE
+28,Hall of Noses,29,1,T29SATURN
+29,Rungus Room,24,1,T24CYMBALS
+29,Rungus Room,27,0,H27PILLOW
+29,Rungus Room,35,0,H35SAWBOY
+30,Deadend,12,0,H12ROBOT
+31,Don't Go In Here,28,1,T28AIRPLANE
+32,Scram Knot 21,25,0,H25FLATDOG
+33,Scram Knot 27a,8,1,T08HERO
+33,Scram Knot 27a,15,0,H15BAT
+44,God of the Sea,5,0,H05WENCES
+44,God of the Sea,34,0,H34BUCKET
+46,Brainsucker Alley Two,14,2,L14STORM
+46,Brainsucker Alley Two,42,1,T42NEWSNOWMAN
+50,Hall of Victory,50,1,T50ROLLO
+52,Hrozz's Landing,54,1,T54BARBER
+53,Cloverleaf,42,0,H42NEWSNOWMAN
+54,Control Room 3,20,0,H20FLATDAD
+55,Unknown,4,1,T04TIE
+57,Rodney's Obstacle Course,3,0,H03WEDGE
+57,Rodney's Obstacle Course,6,2,L06UNICYCLE
+59,Brainsucker Alley Part 4,21,1,T21HEROINE
+59,Brainsucker Alley Part 4,26,1,T26HANDS
+61,Cake,1,0,H01BALLOON
+61,Cake,2,0,H02HAMMER
+61,Cake,3,0,H03WEDGE
+61,Cake,9,1,T09PUNCHING
+61,Cake,24,0,H24FLATBOY
+61,Cake,29,0,H29PIE
+66,Vertigo,32,0,H32UMBRELLA
+67,Trio Tyranny,55,0,H55EYEBALL
+68,Cheezowie,25,1,T25MIRROR
+70,Whole of Illusions,53,2,L53BUZZSAW
+71,Seismic Center,13,0,H13GUMBALL
+81,Sands of Time,52,2,L52BOWLING
